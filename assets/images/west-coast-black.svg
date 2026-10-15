@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 160" xmlns:bx="https://boxy-svg.com">
+  <defs>
+    <bx:grid x="0" y="0" width="10" height="10" divisions="2"/>
+  </defs>
+  <path d="M 720 159.987 L 760 159.987 L 800 -0.013 L 760 -0.013 L 720 159.987 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(-1, 0, 0, -1, 0.00003, -0.000009)"/>
+  <path d="M 732.443 79.987 L 772.443 79.987 L 732.443 79.987 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(-1, 0, 0, -1, -0.000101, 0.000006)"/>
+  <path d="M 670 39.987 L 790 39.987 L 800 -0.013 L 680 -0.013 L 670 39.987 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 760px 79.987px;" transform="matrix(-1, 0, 0, -1, 0.00003, -0.000009)"/>
+  <path d="M 700 -80.013 L 820 -80.013 L 830 -120.01 L 710 -120.01 L 700 -80.013 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 790px -40.013px;" transform="matrix(-1, 0, 0, -1, 0.000038, -0.000039)"/>
+  <path d="M 850 159.987 L 890 159.987 L 930 -0.013 L 890 -0.013 L 850 159.987 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 890px 79.987px;" transform="matrix(-1, 0, 0, -1, 0.000063, -0.000009)"/>
+  <path d="M 930 159.987 L 970 159.987 L 1010 -0.013 L 970 -0.013 L 930 159.987 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 970px 79.987px;" transform="matrix(-1, 0, 0, -1, 0.000083, -0.000009)"/>
+  <path d="M 800 39.987 L 920 39.987 L 930 -0.013 L 810 -0.013 L 800 39.987 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 890px 79.987px;" transform="matrix(-1, 0, 0, -1, 0.000063, -0.000009)"/>
+  <path d="M 830 -80.013 L 950 -80.013 L 960 -120.01 L 840 -120.01 L 830 -80.013 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 920px -40.013px;" transform="matrix(-1, 0, 0, -1, 0.000071, -0.000039)"/>
+  <path d="M 980 159.987 L 1020 159.987 L 1060 -0.013 L 1020 -0.013 L 980 159.987 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 1020px 79.987px;" transform="matrix(-1, 0, 0, -1, 0.000096, -0.000009)"/>
+  <path d="M 1060 159.987 L 1100 159.987 L 1140 -0.013 L 1100 -0.013 L 1060 159.987 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 1100px 79.987px;" transform="matrix(-1, 0, 0, -1, 0.000116, -0.000009)"/>
+  <path d="M 960 -80.013 L 1080 -80.013 L 1090 -120.01 L 970 -120.01 L 960 -80.013 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 1050px -40.013px;" transform="matrix(-1, 0, 0, -1, 0.000104, -0.000039)"/>
+  <path d="M 940 -0.013 L 1060 -0.013 L 1070 -40.01 L 950 -40.01 L 940 -0.013 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 1030px 39.987px;" transform="matrix(-1, 0, 0, -1, 0.000099, -0.000019)"/>
+  <path d="M 1090 -80.013 L 1210 -80.013 L 1220 -120.01 L 1100 -120.01 L 1090 -80.013 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 1180px -40.013px;" transform="matrix(-1, 0, 0, -1, 0.000136, -0.000039)"/>
+  <path d="M 1060 39.984 L 1180 39.984 L 1190 -0.012 L 1070 -0.012 L 1060 39.984 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 1150px 79.984px;" transform="matrix(-1, 0, 0, -1, 0.000129, 0.000006)"/>
+  <path d="M 1075 -20.013 L 1195 -20.013 L 1205 -60.009 L 1085 -60.009 L 1075 -20.013 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 1165px 19.987px;" transform="matrix(-1, 0, 0, -1, 0.000133, -0.000024)"/>
+  <path d="M 1110 159.98 L 1150 159.98 L 1175 59.977 L 1135 59.977 L 1110 159.98 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 1150px 79.98px;" transform="matrix(-1, 0, 0, -1, 0.000129, -0.000082)"/>
+  <path d="M 1175 219.977 L 1215 219.977 L 1240 119.974 L 1200 119.974 L 1175 219.977 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 1215px 139.977px;" transform="matrix(-1, 0, 0, -1, 0.000145, -0.000052)"/>
+  <path d="M 1220 -80.02 L 1340 -80.02 L 1350 -120.02 L 1230 -120.02 L 1220 -80.02 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 1310px -40.02px;" transform="matrix(-1, 0, 0, -1, -0.000154, 0.000057)"/>
+  <path d="M 1280 159.98 L 1320 159.98 L 1360 -0.02 L 1320 -0.02 L 1280 159.98 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 1320px 79.98px;" transform="matrix(-1, 0, 0, -1, -0.000152, -0.000082)"/>
+  <path d="M 350 -80.023 L 470 -80.023 L 480 -120.02 L 360 -120.02 L 350 -80.023 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 440px -40.023px;" transform="matrix(-1, 0, 0, -1, -0.000051, 0.000071)"/>
+  <path d="M 320 39.974 L 440 39.974 L 450 -0.022 L 330 -0.022 L 320 39.974 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 410px 79.974px;" transform="matrix(-1, 0, 0, -1, -0.000058, -0.000038)"/>
+  <path d="M 335 -20.023 L 455 -20.023 L 465 -60.019 L 345 -60.019 L 335 -20.023 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 425px 19.977px;" transform="matrix(-1, 0, 0, -1, -0.000054, -0.000071)"/>
+  <path d="M 370 159.97 L 410 159.97 L 435 59.967 L 395 59.967 L 370 159.97 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 410px 79.97px;" transform="matrix(-1, 0, 0, -1, -0.000058, 0.000036)"/>
+  <path d="M 480 -80.03 L 600 -80.03 L 610 -120.03 L 490 -120.03 L 480 -80.03 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 570px -40.03px;" transform="matrix(-1, 0, 0, -1, -0.000018, 0.000006)"/>
+  <path d="M 540 159.97 L 580 159.97 L 620 -0.03 L 580 -0.03 L 540 159.97 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 580px 79.97px;" transform="matrix(-1, 0, 0, -1, -0.000015, 0.000036)"/>
+  <path d="M 435 219.977 L 475 219.977 L 500 119.974 L 460 119.974 L 435 219.977 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 475px 139.977px;" transform="matrix(-1, 0, 0, -1, -0.000042, -0.000052)"/>
+  <path d="M 220 -80.033 L 340 -80.033 L 350 -120.04 L 230 -120.04 L 220 -80.033 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 310px -40.033px;" transform="matrix(-1, 0, 0, -1, 0.000078, 0.000028)"/>
+  <path d="M 190 39.964 L 310 39.964 L 320 -0.032 L 200 -0.032 L 190 39.964 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 280px 79.964px;" transform="matrix(-1, 0, 0, -1, 0.000071, 0.00008)"/>
+  <path d="M 230.002 -20.043 L 325.001 -20.033 L 335.001 -60.029 L 240.002 -60.039 L 230.002 -20.043 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 295.001px 19.967px;" transform="matrix(-1, 0, 0, -1, 0, 0.000042)"/>
+  <path d="M 210 280.001 L 250 280.001 L 290 119.981 L 250 119.981 L 210 280.001 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 265px 139.984px;" transform="matrix(-1, 0, 0, -1, 0.000067, 0.000036)"/>
+  <path d="M 160 280.014 L 200 280.014 L 240 119.994 L 200 119.994 L 160 280.014 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 215px 139.997px;" transform="matrix(-1, 0, 0, -1, 0.000054, 0.000065)"/>
+  <path d="M 60 280.034 L 100 280.034 L 140 120.014 L 100 120.014 L 60 280.034 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 115px 140.017px;" transform="matrix(-1, 0, 0, -1, 0.000008, 0.000012)"/>
+  <path d="M 125 220.034 L 165 220.034 L 220 120.014 L 180 120.014 L 125 220.034 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 165px 140.017px;" transform="matrix(-1, 0, 0, -1, 0, 0)"/>
+  <path d="M 125 220.067 L 165 220.067 L 160 120.074 L 120 120.074 L 125 220.067 Z" style="stroke: rgb(0, 0, 0); stroke-width: 0; transform-origin: 165px 140.017px;" transform="matrix(-1, 0, 0, -1, 0, 0)"/>
+</svg>
