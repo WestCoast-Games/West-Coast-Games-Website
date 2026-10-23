@@ -3,9 +3,14 @@
   --background: #0f0f0f;
   --surface: #222222;
   --text: #ffffff;
+  --copy: #e2e2e2;
+  --copy-secondary: #c8c8c8;
   --muted: #a8a8a8;
   --accent: #fffc61;
   --border: #2b2b2b;
+  --copy-size: clamp(1.125rem, 1.05rem + 0.3vw, 1.35rem);
+  --copy-size-small: clamp(1.025rem, 0.98rem + 0.18vw, 1.125rem);
+  --copy-size-large: clamp(1.25rem, 1.08rem + 0.55vw, 1.6rem);
 }
 
 * {
@@ -176,7 +181,7 @@ main {
   max-width: 48rem;
   margin: clamp(1.25rem, 3vw, 2rem) auto 0;
   color: #f1f1f1;
-  font-size: clamp(1.05rem, 2vw, 1.4rem);
+  font-size: var(--copy-size-large);
   font-weight: 600;
   line-height: 1.5;
 }
@@ -218,7 +223,7 @@ main {
 .section-heading h2,
 .section-heading-row h2 {
   margin: 0;
-  font-size: clamp(2rem, 5vw, 4rem);
+  font-size: clamp(2.25rem, 5vw, 4.5rem);
   line-height: 1.05;
   letter-spacing: -0.04em;
 }
@@ -227,12 +232,12 @@ main {
 .section-description,
 .project-card p,
 .development-card p {
-  color: var(--muted);
+  color: var(--copy);
 }
 
 .section-copy {
   max-width: 52rem;
-  font-size: clamp(1rem, 2vw, 1.2rem);
+  font-size: var(--copy-size);
 }
 
 .section-copy p:first-child {
@@ -246,6 +251,7 @@ main {
 .section-description {
   max-width: 34rem;
   margin: 0;
+  font-size: var(--copy-size-small);
 }
 
 .section-copy > .text-link {
@@ -264,22 +270,22 @@ main {
 
 .about-hero-heading {
   margin: 0;
-  font-size: clamp(2.5rem, 8vw, 5rem);
+  font-size: clamp(2.75rem, 8vw, 5.5rem);
   line-height: 1;
   letter-spacing: -0.055em;
 }
 
 .about-hero-copy .intro {
   max-width: 60rem;
-  color: #d6d6d6;
-  font-size: clamp(1.2rem, 2.25vw, 1.45rem);
+  color: var(--copy);
+  font-size: var(--copy-size-large);
   font-weight: 500;
   line-height: 1.6;
 }
 
 .about-section .section-copy {
-  color: #d2d2d2;
-  font-size: clamp(1.08rem, 1.8vw, 1.28rem);
+  color: var(--copy);
+  font-size: var(--copy-size);
   font-weight: 500;
   line-height: 1.75;
 }
@@ -287,7 +293,7 @@ main {
 .about-section .section-copy > h3 {
   margin: 0 0 0.75rem;
   color: var(--accent);
-  font-size: clamp(1.5rem, 2.75vw, 2.15rem);
+  font-size: clamp(1.75rem, 2.9vw, 2.4rem);
   font-weight: 850;
   line-height: 1.1;
   letter-spacing: -0.025em;
@@ -298,8 +304,8 @@ main {
 }
 
 .about-section .section-description {
-  color: #d2d2d2;
-  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  color: var(--copy);
+  font-size: var(--copy-size-small);
   font-weight: 500;
   line-height: 1.7;
 }
@@ -354,14 +360,14 @@ main {
 
 .about-value h3 {
   margin: 2rem 0 0.75rem;
-  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
   line-height: 1.1;
 }
 
 .about-value p:last-child {
   margin: 0;
-  color: #d2d2d2;
-  font-size: clamp(1.02rem, 1.35vw, 1.15rem);
+  color: var(--copy);
+  font-size: var(--copy-size);
   font-weight: 500;
   line-height: 1.7;
 }
@@ -433,15 +439,15 @@ main {
 
 .about-milestone h3 {
   margin: 0;
-  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
   line-height: 1.2;
 }
 
 .about-milestone div p {
   max-width: 34rem;
   margin: 0.75rem 0 0;
-  color: #d2d2d2;
-  font-size: clamp(1.02rem, 1.35vw, 1.15rem);
+  color: var(--copy);
+  font-size: var(--copy-size);
   font-weight: 500;
   line-height: 1.7;
 }
@@ -569,7 +575,7 @@ main {
 .founder-copy > h3 {
   margin: 0;
   color: var(--text);
-  font-size: clamp(2.25rem, 5vw, 4rem);
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
   font-weight: 850;
   line-height: 1;
   letter-spacing: -0.045em;
@@ -630,8 +636,8 @@ main {
 
 .founder-skills span {
   margin-top: 0.45rem;
-  color: #bdbdbd;
-  font-size: 0.9rem;
+  color: var(--copy-secondary);
+  font-size: var(--copy-size-small);
   font-weight: 500;
   line-height: 1.55;
 }
@@ -728,12 +734,13 @@ main {
 
 .card-content h3 {
   margin: 0;
-  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
   line-height: 1.1;
 }
 
 .card-content > p:not(.card-label) {
   margin-block: 1rem 1.5rem;
+  font-size: var(--copy-size);
 }
 
 .text-link {
@@ -814,6 +821,7 @@ main {
 }
 
 .update-title {
+  font-size: 1.125rem;
   font-weight: 700;
 }
 
@@ -823,8 +831,8 @@ main {
 }
 
 .update-summary {
-  color: var(--muted);
-  font-size: 0.9rem;
+  color: var(--copy-secondary);
+  font-size: var(--copy-size-small);
   font-weight: 400;
 }
 
@@ -886,15 +894,15 @@ main {
 
 .game-list-content h2 {
   margin: 0;
-  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-size: clamp(2.25rem, 4vw, 4rem);
   line-height: 1.05;
   letter-spacing: -0.04em;
 }
 
 .game-list-content > p:not(.card-label) {
   margin-block: 1.25rem 1.75rem;
-  color: var(--muted);
-  font-size: clamp(1rem, 1.5vw, 1.125rem);
+  color: var(--copy);
+  font-size: var(--copy-size);
 }
 
 .update-archive {
@@ -933,7 +941,7 @@ main {
 .update-lead {
   max-width: 72rem;
   margin: 2rem 0 0;
-  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  font-size: clamp(1.4rem, 2.75vw, 2rem);
   line-height: 1.5;
 }
 
@@ -950,15 +958,15 @@ main {
 
 .update-body h2 {
   margin: 0 0 1rem;
-  font-size: clamp(1.75rem, 4vw, 3rem);
+  font-size: clamp(2rem, 4vw, 3.5rem);
   line-height: 1.1;
   letter-spacing: -0.035em;
 }
 
 .update-body p,
 .update-body li {
-  color: var(--muted);
-  font-size: clamp(1rem, 1.5vw, 1.125rem);
+  color: var(--copy);
+  font-size: var(--copy-size);
   line-height: 1.8;
 }
 
@@ -1045,7 +1053,7 @@ main {
 h1 {
   max-width: none;
   margin: 0;
-  font-size: clamp(2.5rem, 8vw, 5rem);
+  font-size: clamp(2.75rem, 8vw, 5.5rem);
   line-height: 1;
   letter-spacing: -0.055em;
 }
@@ -1053,16 +1061,21 @@ h1 {
 .intro {
   max-width: none;
   margin: 1.5rem 0 0;
-  color: var(--muted);
-  font-size: clamp(1rem, 2vw, 1.2rem);
+  color: var(--copy);
+  font-size: var(--copy-size);
 }
 
 .page-content {
   max-width: none;
 }
 
+.page-content > p:not(.eyebrow) {
+  color: var(--copy);
+  font-size: var(--copy-size);
+}
+
 .page-content h1 {
-  font-size: clamp(2.25rem, 6vw, 4rem);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
 }
 
 .site-footer {
